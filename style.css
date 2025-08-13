@@ -1,0 +1,135 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d1117;
+  padding: 1rem 2rem;
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00bcd4;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 2rem;
+  background-color: #161b22;
+  color: #ffffff;
+}
+
+.profile-pic-container {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: 220px;
+  height: 220px;
+  border-radius: 60%;
+  object-fit: cover;
+  border: 4px solid #00bcd4;
+}
+
+.intro-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.intro-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 600px;
+}
+.My-project {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Two equal columns */
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #160d17;
+  color: #ffffff;
+}
+
+.project, .skills {
+  padding: 1rem;
+  background-color: #1f2937;
+  border-radius: 8px;
+}
+.footers{
+    display: flex;
+    justify-content: center;
+    color: blue;
+    background-color: gray;
+}
+.contact-section {
+  background-color: #161b22;
+  color: #ffffff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form label {
+  text-align: left;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  padding: 0.75rem;
+  background-color: #00bcd4;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #0097a7;
+}
